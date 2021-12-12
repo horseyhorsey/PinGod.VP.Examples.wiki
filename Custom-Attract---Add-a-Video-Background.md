@@ -2,7 +2,7 @@
 ---
 
 - Open project with Godot
-- Find the `Attract.tscn` right click and duplicate and give it a name, `CustomAttract.tscn`
+- Find the `Attract.tscn` in the addons `res://addons/Modes/attract`, right click and duplicate and give it a name, `CustomAttract.tscn`
 - Drag the `CustomAttract.tscn` to the modes folder in the game project (or move in file computer system)
 - Open `MainScene.tscn` in text editor and update the attract scene to `res://modes/CustomAttract.tscn`. Click Godot to `Reload` the scene.
 
