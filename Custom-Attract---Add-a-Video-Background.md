@@ -1,5 +1,3 @@
-## Custom Attract - Add a Video Background
-
 ### 1. Using a duplicated BasicGame as starter project
 ---
 
