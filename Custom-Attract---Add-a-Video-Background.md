@@ -12,7 +12,8 @@
 - Delete the `Background` in the scene. This will remove the grey background behind the PUSH START text.
 - Select the top node, `Attract` then right click > add child Node. Search for `VideoPlayerPinball` and add one. * If this node isn't in the search then the addons aren't enabled.
 - Push the `Layout` button whilst selected on the `VideoPlayer` and anchor it to be `Full Rect` to fill the screen
-- Add your video file to the players Stream dropdown and use the options in the inspector. `ogv` video format works best on windows. 
+- Add your video file to the players Stream dropdown and use the options in the inspector.
+- Check `Play When Visible` and `Loop` and run the game / scene
 
 
 ### 3. Video formats
